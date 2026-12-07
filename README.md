@@ -6,7 +6,7 @@ Flujo: MySQL guarda, R y Python leen y escriben sus resultados, Power BI solo le
 
 ## 1. Reproducir la base (cada integrante, una vez, en su computador)
 1. Instalar MySQL y Python 3.10 o superior: `pip install -r requirements.txt`.
-2. Descargar `bd_exportaciones2026.xlsx` (Datos Abiertos Bogotá, dataset «Exportaciones Bogotá») y ponerlo en `datos/`. Pesa ~20 MB y no se sube al repositorio.
+2. El archivo `datos/bd_exportaciones2026.xlsx` (20 MB) ya viene en el repositorio, para que todos trabajen con los mismos datos. Fuente: Datos Abiertos Bogotá, dataset «Exportaciones Bogotá», descargado el 7 de diciembre de 2026 de https://datosabiertos.bogota.gov.co/dataset/e1913a71-5964-4da0-9721-3666316e0c20/resource/5e6d2211-1e13-4704-8a12-50e2cbab60a5/download/bd_exportaciones2026.xlsx . El portal reemplaza el archivo en esa misma dirección cuando actualiza los datos, por eso se guarda una copia aquí.
 3. Crear la base: ejecutar `sql/01_crear_base.sql` como root (en Workbench o con `mysql -u root -p < sql/01_crear_base.sql`).
 4. Crear usuarios: en `sql/02_usuarios.sql` cambiar `CAMBIAR_CLAVE_ESTUDIANTE` y `CAMBIAR_CLAVE_LECTOR` por claves propias y ejecutarlo como root. Crea `estudiante` (escribe, lo usan R y Python) y `powerbi_lector` (solo lee, lo usa Power BI). No se sube la versión con claves reales.
 5. Copiar `.env.example` a `.env` y poner `MYSQL_CLAVE=` con la clave que le puso a `estudiante`. El `.env` no se sube.
@@ -71,4 +71,4 @@ dbDisconnect(con)
 `datos/` fuentes y catálogo de regiones · `sql/` scripts · `python/` carga y modelos · `R/` análisis · `powerbi/` tablero · `informe/` diagrama y texto · `docs/` diccionario.
 
 ## 5. Fuente y licencia
-Datos abiertos de Bogotá, licencia CC BY-NC-SA 4.0: uso no comercial, con atribución y la misma licencia. Fuente primaria: DIAN.
+Datos abiertos de Bogotá, licencia CC BY-NC-SA 4.0: uso no comercial, con atribución y la misma licencia. Fuente primaria: DIAN; publica la Secretaría Distrital de Desarrollo Económico (SDDE). La ficha técnica está en la primera hoja del archivo.
