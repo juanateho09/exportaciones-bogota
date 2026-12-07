@@ -1,0 +1,369 @@
+codigo_aladi,iso3,region
+2,XCF,Zona franca
+4,XCF,Zona franca
+13,AFG,Asia
+15,ALA,Europa
+17,ALB,Europa
+22,XCF,Zona franca
+23,DEU,Europa
+24,ATA,Antártida
+26,ARM,Asia
+27,ABW,América del Norte
+29,BIH,Europa
+31,BFA,África
+37,AND,Europa
+40,AGO,África
+41,AIA,América del Norte
+43,ATG,América del Norte
+53,SAU,Asia
+59,DZA,África
+63,ARG,América del Sur
+69,AUS,Oceanía
+72,AUT,Europa
+74,AZE,Asia
+77,BHS,América del Norte
+80,BHR,Asia
+81,BGD,Asia
+83,BRB,América del Norte
+87,BEL,Europa
+88,BLZ,América del Norte
+90,BMU,América del Norte
+91,BLR,Europa
+93,MMR,Asia
+97,BOL,América del Sur
+98,BES,América del Norte
+101,BWA,África
+102,BVT,Antártida
+105,BRA,América del Sur
+108,BRN,Asia
+111,BGR,Europa
+115,BDI,África
+119,BTN,Asia
+127,CPV,África
+129,XCF,Zona franca
+130,XCF,Zona franca
+131,XCF,Zona franca
+133,XCF,Zona franca
+134,XCF,Zona franca
+137,CYM,América del Norte
+141,KHM,Asia
+145,CMR,África
+149,CAN,América del Norte
+159,VAT,Europa
+165,CCK,Asia
+169,COL,América del Sur
+173,COM,África
+177,COG,África
+183,COK,Oceanía
+187,PRK,Asia
+190,KOR,Asia
+193,CIV,África
+196,CRI,América del Norte
+198,HRV,Europa
+199,CUB,América del Norte
+200,CUW,América del Norte
+202,XCF,Zona franca
+203,TCD,África
+204,XCF,Zona franca
+205,XCF,Zona franca
+206,XCF,Zona franca
+207,XCF,Zona franca
+209,XCF,Zona franca
+211,CHL,América del Sur
+212,XCF,Zona franca
+213,XCF,Zona franca
+214,XCF,Zona franca
+215,CHN,Asia
+216,XCF,Zona franca
+217,XCF,Zona franca
+218,TWN,Asia
+221,CYP,Asia
+222,XCF,Zona franca
+223,XCF,Zona franca
+224,XCF,Zona franca
+225,XCF,Zona franca
+226,XCF,Zona franca
+227,XCF,Zona franca
+229,BEN,África
+232,DNK,Europa
+235,DMA,América del Norte
+239,ECU,América del Sur
+240,EGY,África
+242,SLV,América del Norte
+243,ERI,África
+244,ARE,Asia
+245,ESP,Europa
+246,SVK,Europa
+247,SVN,Europa
+249,USA,América del Norte
+251,EST,Europa
+253,ETH,África
+259,FRO,Europa
+267,PHL,Asia
+271,FIN,Europa
+275,FRA,Europa
+281,GAB,África
+285,GMB,África
+287,GEO,Asia
+289,GHA,África
+293,GIB,Europa
+297,GRD,América del Norte
+301,GRC,Europa
+305,GRL,América del Norte
+309,GLP,América del Norte
+313,GUM,Oceanía
+317,GTM,América del Norte
+325,GUF,América del Sur
+327,GGY,Europa
+329,GIN,África
+331,GNQ,África
+334,GNB,África
+337,GUY,América del Sur
+341,HTI,América del Norte
+343,HMD,Antártida
+345,HND,América del Norte
+351,HKG,Asia
+355,HUN,Europa
+361,IND,Asia
+365,IDN,Asia
+369,IRQ,Asia
+372,IRN,Asia
+375,IRL,Europa
+379,ISL,Europa
+383,ISR,Asia
+386,ITA,Europa
+391,JAM,América del Norte
+399,JPN,Asia
+401,JEY,Europa
+403,JOR,Asia
+406,KAZ,Asia
+410,KEN,África
+411,KIR,Oceanía
+412,KGZ,Asia
+413,KWT,Asia
+420,LAO,Asia
+426,LSO,África
+429,LVA,Europa
+431,LBN,Asia
+434,LBR,África
+438,LBY,África
+440,LIE,Europa
+443,LTU,Europa
+445,LUX,Europa
+447,MAC,Asia
+448,MKD,Europa
+450,MDG,África
+455,MYS,Asia
+458,MWI,África
+461,MDV,Asia
+464,MLI,África
+467,MLT,Europa
+468,IMN,Europa
+469,MNP,Oceanía
+470,FLK,América del Sur
+472,MHL,Oceanía
+474,MAR,África
+477,MTQ,América del Norte
+485,MUS,África
+488,MRT,África
+489,MYT,África
+493,MEX,América del Norte
+494,FSM,Oceanía
+496,MDA,Europa
+497,MNG,Asia
+498,MCO,Europa
+500,MNE,Europa
+501,MSR,América del Norte
+505,MOZ,África
+507,NAM,África
+508,NRU,Oceanía
+511,CXR,Asia
+517,NPL,Asia
+521,NIC,América del Norte
+525,NER,África
+528,NGA,África
+531,NIU,Oceanía
+535,NFK,Oceanía
+538,NOR,Europa
+542,NCL,Oceanía
+545,PNG,Oceanía
+548,NZL,Oceanía
+551,VUT,Oceanía
+556,OMN,Asia
+566,UMI,Oceanía
+573,NLD,Europa
+576,PAK,Asia
+578,PLW,Oceanía
+579,PSE,Asia
+580,PAN,América del Norte
+586,PRY,América del Sur
+589,PER,América del Sur
+593,PCN,Oceanía
+599,PYF,Oceanía
+603,POL,Europa
+607,PRT,Europa
+611,PRI,América del Norte
+618,QAT,Asia
+620,XCF,Zona franca
+621,XCF,Zona franca
+623,XCF,Zona franca
+624,XCF,Zona franca
+625,XCF,Zona franca
+626,XCF,Zona franca
+628,GBR,Europa
+631,XCF,Zona franca
+633,XCF,Zona franca
+634,XCF,Zona franca
+635,XCF,Zona franca
+636,XCF,Zona franca
+637,XCF,Zona franca
+640,CAF,África
+644,CZE,Europa
+647,DOM,América del Norte
+650,XCF,Zona franca
+651,XCF,Zona franca
+653,XCF,Zona franca
+654,XCF,Zona franca
+656,XCF,Zona franca
+657,XCF,Zona franca
+658,XCF,Zona franca
+660,REU,África
+665,ZWE,África
+670,ROU,Europa
+675,RWA,África
+676,RUS,Europa
+677,SLB,Oceanía
+685,ESH,África
+687,WSM,Oceanía
+690,ASM,Oceanía
+693,BLM,América del Norte
+694,SGS,América del Sur
+695,KNA,América del Norte
+697,SMR,Europa
+698,MAF,América del Norte
+699,SXM,América del Norte
+700,SPM,América del Norte
+705,VCT,América del Norte
+710,SHN,África
+715,LCA,América del Norte
+720,STP,África
+728,SEN,África
+729,SRB,Europa
+731,SYC,África
+735,SLE,África
+741,SGP,Asia
+744,SYR,Asia
+748,SOM,África
+750,LKA,Asia
+756,ZAF,África
+759,SDN,África
+760,SSD,África
+764,SWE,Europa
+767,CHE,Europa
+770,SUR,América del Sur
+772,SJM,Europa
+773,SWZ,África
+774,TJK,Asia
+776,THA,Asia
+780,TZA,África
+783,DJI,África
+786,ATF,Antártida
+787,IOT,Asia
+788,TLS,Asia
+790,XCF,Zona franca
+791,XCF,Zona franca
+793,XCF,Zona franca
+794,XCF,Zona franca
+795,XCF,Zona franca
+796,XCF,Zona franca
+797,XCF,Zona franca
+800,TGO,África
+801,XCF,Zona franca
+802,XCF,Zona franca
+805,TKL,Oceanía
+810,TON,Oceanía
+815,TTO,América del Norte
+820,TUN,África
+823,TCA,América del Norte
+825,TKM,Asia
+827,TUR,Asia
+828,TUV,Oceanía
+830,UKR,Europa
+833,UGA,África
+845,URY,América del Sur
+847,UZB,Asia
+850,VEN,América del Sur
+855,VNM,Asia
+863,VGB,América del Norte
+866,VIR,América del Norte
+870,FJI,Oceanía
+875,WLF,Oceanía
+880,YEM,Asia
+888,COD,África
+890,ZMB,África
+902,XCF,Zona franca
+903,XCF,Zona franca
+904,XCF,Zona franca
+905,XCF,Zona franca
+906,XCF,Zona franca
+907,XCF,Zona franca
+911,XCF,Zona franca
+913,XCF,Zona franca
+914,XCF,Zona franca
+915,XCF,Zona franca
+916,XCF,Zona franca
+917,XCF,Zona franca
+918,XCF,Zona franca
+919,XCF,Zona franca
+920,XCF,Zona franca
+924,XCF,Zona franca
+925,XCF,Zona franca
+928,XCF,Zona franca
+929,XCF,Zona franca
+930,XCF,Zona franca
+931,XCF,Zona franca
+933,XCF,Zona franca
+934,XCF,Zona franca
+935,XCF,Zona franca
+939,XCF,Zona franca
+940,XCF,Zona franca
+941,XCF,Zona franca
+942,XCF,Zona franca
+943,XCF,Zona franca
+944,XCF,Zona franca
+948,XCF,Zona franca
+950,XCF,Zona franca
+951,XCF,Zona franca
+953,XCF,Zona franca
+954,XCF,Zona franca
+955,XCF,Zona franca
+956,XCF,Zona franca
+957,XCF,Zona franca
+958,XCF,Zona franca
+959,XCF,Zona franca
+960,XCF,Zona franca
+961,XCF,Zona franca
+962,XCF,Zona franca
+963,XCF,Zona franca
+965,XCF,Zona franca
+966,XCF,Zona franca
+968,XCF,Zona franca
+969,XCF,Zona franca
+972,XCF,Zona franca
+973,XCF,Zona franca
+974,XCF,Zona franca
+976,XCF,Zona franca
+979,XCF,Zona franca
+980,XCF,Zona franca
+981,XCF,Zona franca
+982,XCF,Zona franca
+984,XCF,Zona franca
+985,XCF,Zona franca
+987,XCF,Zona franca
+988,XCF,Zona franca
+989,XCF,Zona franca
+991,XCF,Zona franca
+995,XCF,Zona franca
+996,XCF,Zona franca
+997,XCF,Zona franca
+998,XCF,Zona franca

@@ -1,0 +1,6 @@
+.env
+datos/*.xlsx
+datos/*.csv
+!datos/region_pais.csv
+*.db
+__pycache__/

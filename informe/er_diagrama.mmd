@@ -1,0 +1,67 @@
+erDiagram
+    DEPARTAMENTO ||--o{ EXPORTACION : "origen"
+    PAIS ||--o{ EXPORTACION : "destino"
+    TIEMPO ||--o{ EXPORTACION : "periodo"
+    TIPO_EXPORTACION ||--o{ EXPORTACION : "clasifica"
+    NIVEL_TECNOLOGICO ||--o{ EXPORTACION : "clasifica"
+    CIIU ||--o{ EXPORTACION : "sector"
+    UNIDAD ||--o{ EXPORTACION : "mide"
+    PARTIDA ||--o{ EXPORTACION : "producto"
+    CAPITULO ||--o{ PARTIDA : "agrupa"
+
+    EXPORTACION {
+        int id_exportacion PK
+        int id_tiempo FK
+        smallint id_departamento FK
+        smallint id_pais FK
+        tinyint id_tipo FK
+        char4 id_partida FK
+        char4 id_ciiu FK
+        tinyint id_nivel FK
+        varchar id_unidad FK
+        double dolares_fob
+        double kg_netos
+        double cantidad
+    }
+    DEPARTAMENTO {
+        smallint id_departamento PK
+        varchar nombre
+    }
+    PAIS {
+        smallint id_pais PK
+        varchar nombre
+        smallint codigo_m49
+        char3 iso3
+        varchar region
+    }
+    CAPITULO {
+        char2 id_capitulo PK
+        varchar nombre
+    }
+    PARTIDA {
+        char4 id_partida PK
+        varchar nombre
+        char2 id_capitulo FK
+    }
+    CIIU {
+        char4 id_ciiu PK
+        varchar descripcion
+    }
+    NIVEL_TECNOLOGICO {
+        tinyint id_nivel PK
+        varchar nombre
+    }
+    TIPO_EXPORTACION {
+        tinyint id_tipo PK
+        varchar nombre
+    }
+    UNIDAD {
+        varchar id_unidad PK
+        varchar nombre
+    }
+    TIEMPO {
+        int id_tiempo PK
+        smallint anio
+        tinyint mes
+        tinyint trimestre
+    }
