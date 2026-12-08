@@ -14,9 +14,14 @@ load_dotenv(RAIZ / ".env")
 if os.getenv("DB_URL"):
     engine = create_engine(os.getenv("DB_URL"))
 else:
-    engine = create_engine(URL.create("mysql+pymysql", username="estudiante",
-                                      password=os.getenv("MYSQL_CLAVE"), host="localhost",
-                                      port=3306, database="exportaciones"))
+    ca = os.getenv("MYSQL_SSL_CA")
+    if ca and not Path(ca).is_absolute():
+        ca = str(RAIZ / ca)
+    engine = create_engine(
+        URL.create("mysql+pymysql", username=os.getenv("MYSQL_USUARIO", "estudiante"),
+                   password=os.getenv("MYSQL_CLAVE"), host=os.getenv("MYSQL_HOST", "localhost"),
+                   port=int(os.getenv("MYSQL_PUERTO", "3306")), database=os.getenv("MYSQL_BD", "exportaciones")),
+        connect_args={"ssl": {"ca": ca}} if ca else {})
 
 
 libro = pd.ExcelFile(ruta)
