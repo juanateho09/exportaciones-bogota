@@ -101,6 +101,9 @@ dbDisconnect(con)
 - Semillas fijas (`random_state=2026` en Python, `set.seed(2026)` en R).
 - Ninguna clave en el código ni en el repositorio: siempre `.env` o `.Renviron`.
 
+## 2B. Modelos de Python
+Con el `.env` configurado: `python python/modelos.py`. Lee `v_exportacion_detalle` (Bogotá) y reemplaza las tablas `py_metricas`, `py_predicciones` (conjunto de prueba) y `py_importancia`. Cada una tiene la columna `escenario` (con y sin tamaño del envío). Resultados en `informe/modelos_python.md`.
+
 ## 3. Trabajo en equipo con Git
 - Primera vez: `git clone <URL del repositorio>`.
 - Antes de empezar a trabajar: `git pull`.
